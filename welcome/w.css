@@ -9,6 +9,7 @@ a{color:var(--d);text-underline-offset:.2em}:focus-visible{outline:3px solid var
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:.7rem 1.4rem;border:2px solid var(--ink);background:var(--ink);color:#fff;font:600 1.05rem/1.25 Frank,sans-serif;text-decoration:none;cursor:pointer}.btn:hover{background:#3b3b3b}.btn.o{background:var(--o);border-color:var(--o);color:#111}.btn.o:hover{background:#ff8e14;border-color:#ff8e14}.btn.l{background:#fff;color:var(--ink)}.btn.l:hover{background:var(--soft)}
 video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#1b2a4a}
 .acts{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);margin-block:2.4rem}.acts section{border-top:5px solid var(--o);padding-top:1rem}.paper{padding-bottom:2.5rem}
+.built{background:var(--soft);padding:clamp(1.3rem,3vw,2rem);margin-bottom:2.4rem}.built dl{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem 2rem;margin:.8rem 0 0}.built dt{font-weight:700;font-size:1.2rem}.built dd{margin:.2rem 0 0}
 footer{border-top:1px solid var(--rule);padding-block:1.4rem 2rem;font-size:1rem}
 /* form */
 .bar{height:8px;background:var(--soft);margin:.4rem 0 1.6rem}.bar i{display:block;height:100%;background:var(--o);transition:width .25s}
@@ -18,4 +19,4 @@ input[type=text],input[type=tel],input[type=email],textarea{width:100%;min-heigh
 .crs{border-top:1px solid var(--rule);padding:.8rem 0}.crs>label{display:flex;align-items:center;gap:.7rem;min-height:44px;font-weight:600;cursor:pointer}.crs>div{display:grid;grid-template-columns:1fr 2fr;gap:.7rem;padding:.3rem 0 .4rem 1.95rem}.crs span{font-size:.95rem}
 .nav{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.5rem 0 1rem}.saved{font-size:.95rem;color:#5a5148}
 .sum{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--soft);padding:1.1rem;font:400 1rem/1.5 Frank,Dev,sans-serif;max-height:24rem;overflow:auto;margin:0 0 1.2rem}.msg{border-top:5px solid var(--o);background:var(--soft);padding:1rem;margin-top:1rem}
-@media(max-width:640px){.acts{grid-template-columns:1fr}.acts .btn,.nav .btn,.paper .btn{width:100%}.crs>div{grid-template-columns:1fr;padding-left:0}}
+@media(max-width:640px){.built dl{grid-template-columns:1fr}.acts{grid-template-columns:1fr}.acts .btn,.nav .btn,.paper .btn{width:100%}.crs>div{grid-template-columns:1fr;padding-left:0}}
